@@ -28,7 +28,7 @@ const jsonLd = {
   email: biz.email,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Near Mulani Auto Garage, Opposite Children Hospital, Kharadi Road, Chandan Nagar",
+    streetAddress: "Near Mulani Auto Garage, Opposite Jadhav childran hospital, Kharadi Road, Chandan Nagar",
     addressLocality: "Pune", addressRegion: "Maharashtra", postalCode: "411014", addressCountry: "IN",
   },
   geo: { "@type": "GeoCoordinates", latitude: biz.lat, longitude: biz.lng },
